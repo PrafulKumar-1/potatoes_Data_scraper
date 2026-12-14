@@ -4219,3 +4219,94 @@
 2026-12-07 12:52:11,650 | INFO | Saved 2 leads
 2026-12-07 12:52:11,651 | INFO | CSV saved to: /home/runner/work/potatoes_Data_scraper/potatoes_Data_scraper/output/india_potato_buyers.csv
 2026-12-07 12:52:11,651 | INFO | JSON saved to: /home/runner/work/potatoes_Data_scraper/potatoes_Data_scraper/output/india_potato_buyers.json
+2026-12-14 18:42:08,495 | WARNING | [SKIP] Europages robots disallow search template: https://www.europages.co.uk/companies/potato+buyer+india.html
+2026-12-14 18:42:08,496 | INFO | [ADAPTER DONE] Europages -> 0 leads
+2026-12-14 18:42:08,980 | WARNING | [SKIP] Kompass robots disallow search template: https://www.kompass.com/en/searchCompanies/?text=potato+buyer+india
+2026-12-14 18:42:08,980 | INFO | [ADAPTER DONE] Kompass -> 0 leads
+2026-12-14 18:42:09,271 | WARNING | [SKIP] TradeIndia robots disallow search template: https://www.tradeindia.com/search.html?keyword=potato+buyer+india
+2026-12-14 18:42:09,271 | INFO | [ADAPTER DONE] TradeIndia -> 0 leads
+2026-12-14 18:42:09,620 | WARNING | [SKIP] ExportersIndia robots disallow search template: https://www.exportersindia.com/search.php?keyword=potato+buyer+india
+2026-12-14 18:42:09,620 | INFO | [ADAPTER DONE] ExportersIndia -> 0 leads
+2026-12-14 18:42:09,966 | WARNING | [SKIP] IndiaMART sample request failed for https://dir.indiamart.com/impcat/potato.html (429 Client Error: Too Many Requests for url: https://dir.indiamart.com/impcat/potato.html)
+2026-12-14 18:42:10,127 | WARNING | [SKIP] IndiaMART sample request failed for https://dir.indiamart.com/impcat/frozen-potato.html (429 Client Error: Too Many Requests for url: https://dir.indiamart.com/impcat/frozen-potato.html)
+2026-12-14 18:42:10,288 | WARNING | [SKIP] IndiaMART sample request failed for https://dir.indiamart.com/impcat/potato-starch.html (429 Client Error: Too Many Requests for url: https://dir.indiamart.com/impcat/potato-starch.html)
+2026-12-14 18:42:10,450 | WARNING | [SKIP] IndiaMART sample request failed for https://dir.indiamart.com/impcat/seed-potatoes.html (429 Client Error: Too Many Requests for url: https://dir.indiamart.com/impcat/seed-potatoes.html)
+2026-12-14 18:42:10,610 | WARNING | [SKIP] IndiaMART sample request failed for https://dir.indiamart.com/impcat/french-fries.html (429 Client Error: Too Many Requests for url: https://dir.indiamart.com/impcat/french-fries.html)
+2026-12-14 18:42:10,771 | WARNING | [SKIP] IndiaMART sample request failed for https://dir.indiamart.com/impcat/potato-powder.html (429 Client Error: Too Many Requests for url: https://dir.indiamart.com/impcat/potato-powder.html)
+2026-12-14 18:42:10,932 | WARNING | [SKIP] IndiaMART sample request failed for https://dir.indiamart.com/impcat/potato-flake.html (429 Client Error: Too Many Requests for url: https://dir.indiamart.com/impcat/potato-flake.html)
+2026-12-14 18:42:11,092 | WARNING | [SKIP] IndiaMART sample request failed for https://dir.indiamart.com/impcat/potato-granule.html (429 Client Error: Too Many Requests for url: https://dir.indiamart.com/impcat/potato-granule.html)
+2026-12-14 18:42:11,092 | INFO | [ADAPTER DONE] IndiaMART -> 0 leads
+2026-12-14 18:42:11,605 | WARNING | [SKIP] Justdial sample request failed for https://www.justdial.com/search?q=potato+buyer+india (403 Client Error: Forbidden for url: https://www.justdial.com/search?q=potato+buyer+india)
+2026-12-14 18:42:11,606 | INFO | [ADAPTER DONE] Justdial -> 0 leads
+2026-12-14 18:42:11,720 | WARNING | [SKIP] Yellow Pages India robots disallow search template: https://www.yellowpages.in/search/potato+buyer+india
+2026-12-14 18:42:11,720 | INFO | [ADAPTER DONE] Yellow Pages India -> 0 leads
+2026-12-14 18:42:13,263 | INFO | [SEARCH] Go4WorldBusiness | potato buyer india
+2026-12-14 18:42:26,109 | INFO | [FOUND] https://www.go4worldbusiness.com/member/new -> 1 leads
+2026-12-14 18:42:39,778 | INFO | [FOUND] https://www.go4worldbusiness.com/member/displayproducts -> 1 leads
+2026-12-14 18:42:52,769 | INFO | [FOUND] https://www.go4worldbusiness.com/member/becomepremium -> 1 leads
+2026-12-14 18:43:06,593 | INFO | [FOUND] https://www.go4worldbusiness.com/member/dashboard/buy-requirements -> 1 leads
+2026-12-14 18:43:18,841 | INFO | [FOUND] https://www.go4worldbusiness.com/member/dashboard/matching-buyleads -> 1 leads
+2026-12-14 18:43:33,555 | INFO | [FOUND] https://www.go4worldbusiness.com/member/dashboard/products -> 1 leads
+2026-12-14 18:43:33,555 | INFO | [SEARCH] Go4WorldBusiness | potato importer india
+2026-12-14 18:43:34,720 | INFO | [SEARCH] Go4WorldBusiness | potato distributor india
+2026-12-14 18:43:36,012 | INFO | [SEARCH] Go4WorldBusiness | potato wholesaler india
+2026-12-14 18:43:37,535 | INFO | [SEARCH] Go4WorldBusiness | fresh potato buyer india
+2026-12-14 18:43:39,184 | INFO | [SEARCH] Go4WorldBusiness | processing potato buyer india
+2026-12-14 18:43:40,448 | INFO | [SEARCH] Go4WorldBusiness | frozen potato buyer india
+2026-12-14 18:43:41,553 | INFO | [SEARCH] Go4WorldBusiness | table potato buyer india
+2026-12-14 18:43:42,804 | INFO | [SEARCH] Go4WorldBusiness | seed potato buyer india
+2026-12-14 18:43:44,019 | INFO | [SEARCH] Go4WorldBusiness | potato chips manufacturer india
+2026-12-14 18:43:45,085 | INFO | [SEARCH] Go4WorldBusiness | french fries manufacturer india
+2026-12-14 18:43:46,241 | INFO | [SEARCH] Go4WorldBusiness | potato starch buyer india
+2026-12-14 18:43:47,359 | INFO | [SEARCH] Go4WorldBusiness | dehydrated potato buyer india
+2026-12-14 18:43:48,476 | INFO | [SEARCH] Go4WorldBusiness | potato flakes buyer india
+2026-12-14 18:43:49,506 | INFO | [SEARCH] Go4WorldBusiness | potato granules buyer india
+2026-12-14 18:43:50,641 | INFO | [SEARCH] Go4WorldBusiness | potato powder buyer india
+2026-12-14 18:43:51,959 | INFO | [SEARCH] Go4WorldBusiness | potato processing company india
+2026-12-14 18:43:53,186 | INFO | [SEARCH] Go4WorldBusiness | snack manufacturer potato india
+2026-12-14 18:43:54,237 | INFO | [SEARCH] Go4WorldBusiness | frozen foods company potato india
+2026-12-14 18:43:55,362 | INFO | [SEARCH] Go4WorldBusiness | food distributor potatoes india
+2026-12-14 18:43:56,738 | INFO | [SEARCH] Go4WorldBusiness | agro importer potatoes india
+2026-12-14 18:43:57,758 | INFO | [SEARCH] Go4WorldBusiness | retail chain potato procurement india
+2026-12-14 18:43:58,815 | INFO | [SEARCH] Go4WorldBusiness | hotel supply potato buyer india
+2026-12-14 18:44:00,031 | INFO | [SEARCH] Go4WorldBusiness | canteen supplier potato india
+2026-12-14 18:44:01,116 | INFO | [SEARCH] Go4WorldBusiness | institutional potato buyer india
+2026-12-14 18:44:02,164 | INFO | [SEARCH] Go4WorldBusiness | bulk potato purchase india
+2026-12-14 18:44:03,354 | INFO | [SEARCH] Go4WorldBusiness | potato procurement company india
+2026-12-14 18:44:04,586 | INFO | [SEARCH] Go4WorldBusiness | potato trading company india
+2026-12-14 18:44:05,707 | INFO | [SEARCH] Go4WorldBusiness | aloo buyer india
+2026-12-14 18:44:06,684 | INFO | [SEARCH] Go4WorldBusiness | aloo wholesaler india
+2026-12-14 18:44:07,649 | INFO | [SEARCH] Go4WorldBusiness | potato supplier for chips india
+2026-12-14 18:44:08,871 | INFO | [SEARCH] Go4WorldBusiness | potato supplier for fries india
+2026-12-14 18:44:09,969 | INFO | [SEARCH] Go4WorldBusiness | potato starch manufacturer india
+2026-12-14 18:44:11,126 | INFO | [SEARCH] Go4WorldBusiness | potato flakes importer india
+2026-12-14 18:44:12,227 | INFO | [SEARCH] Go4WorldBusiness | potato flakes distributor india
+2026-12-14 18:44:13,299 | INFO | [SEARCH] Go4WorldBusiness | potato granules importer india
+2026-12-14 18:44:14,328 | INFO | [SEARCH] Go4WorldBusiness | potato products buyer india
+2026-12-14 18:44:15,546 | INFO | [SEARCH] Go4WorldBusiness | frozen french fries buyer india
+2026-12-14 18:44:16,630 | INFO | [SEARCH] Go4WorldBusiness | potato wafer manufacturer india
+2026-12-14 18:44:17,701 | INFO | [SEARCH] Go4WorldBusiness | namkeen manufacturer potato india
+2026-12-14 18:44:18,897 | INFO | [SEARCH] Go4WorldBusiness | quick service restaurant potato supplier india
+2026-12-14 18:44:19,956 | INFO | [SEARCH] Go4WorldBusiness | food service potato buyer india
+2026-12-14 18:44:21,315 | INFO | [SEARCH] Go4WorldBusiness | cold storage potato trader india
+2026-12-14 18:44:22,467 | INFO | [SEARCH] Go4WorldBusiness | vegetable distributor potatoes india
+2026-12-14 18:44:23,716 | INFO | [SEARCH] Go4WorldBusiness | farm produce buyer potato india
+2026-12-14 18:44:24,908 | INFO | [SEARCH] Go4WorldBusiness | food ingredient buyer potato starch india
+2026-12-14 18:44:25,937 | INFO | [SEARCH] Go4WorldBusiness | processed food company potato india
+2026-12-14 18:44:27,014 | INFO | [SEARCH] Go4WorldBusiness | potato export buyer india
+2026-12-14 18:44:28,166 | INFO | [SEARCH] Go4WorldBusiness | potato import company india
+2026-12-14 18:44:29,247 | INFO | [SEARCH] Go4WorldBusiness | potato purchasing manager india
+2026-12-14 18:44:30,421 | INFO | [SEARCH] Go4WorldBusiness | potato sourcing company india
+2026-12-14 18:44:31,502 | INFO | [SEARCH] Go4WorldBusiness | potato contract buyer india
+2026-12-14 18:44:33,029 | INFO | [SEARCH] Go4WorldBusiness | potato b2b buyer india
+2026-12-14 18:44:34,080 | INFO | [SEARCH] Go4WorldBusiness | industrial potato buyer india
+2026-12-14 18:44:35,359 | INFO | [SEARCH] Go4WorldBusiness | potato manufacturer contact india
+2026-12-14 18:44:36,398 | INFO | [SEARCH] Go4WorldBusiness | potato procurement lead india
+2026-12-14 18:44:37,448 | INFO | [SEARCH] Go4WorldBusiness | potato bulk buyer india
+2026-12-14 18:44:38,542 | INFO | [SEARCH] Go4WorldBusiness | potato demand company india
+2026-12-14 18:44:39,618 | INFO | [SEARCH] Go4WorldBusiness | potato buyer email india
+2026-12-14 18:44:40,748 | INFO | [SEARCH] Go4WorldBusiness | potato processing plant india
+2026-12-14 18:44:42,101 | INFO | [ADAPTER DONE] Go4WorldBusiness -> 2 leads
+2026-12-14 18:44:42,102 | INFO | Saved 2 leads
+2026-12-14 18:44:42,103 | INFO | CSV saved to: /home/runner/work/potatoes_Data_scraper/potatoes_Data_scraper/output/india_potato_buyers.csv
+2026-12-14 18:44:42,103 | INFO | JSON saved to: /home/runner/work/potatoes_Data_scraper/potatoes_Data_scraper/output/india_potato_buyers.json
